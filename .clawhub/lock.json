@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "security-audit-toolkit": {
+      "version": "1.0.0",
+      "installedAt": 1771504844002
+    },
+    "calendar-reminders": {
+      "version": "0.1.0",
+      "installedAt": 1771504978877
+    },
+    "email-daily-summary": {
+      "version": "0.1.0",
+      "installedAt": 1771504980409
+    },
+    "feishu-api-bitable": {
+      "version": "1.0.0",
+      "installedAt": 1771504983068
+    },
+    "content-writing-thought-leadership": {
+      "version": "1.0.0",
+      "installedAt": 1771504985026
+    },
+    "web-research-assistant": {
+      "version": "0.1.0",
+      "installedAt": 1771504987274
+    }
+  }
+}
