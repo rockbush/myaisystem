@@ -1,0 +1,15 @@
+# memory index (L0)
+# Agent 每次回忆先读这个文件，再决定读哪个具体文件
+
+## active topics
+- openclaw setup & config (files: 2026-02-20.md, ../MEMORY.md)
+- browser control fix (files: 2026-02-20.md)
+- memory system build (files: 2026-02-20.md, insights/2026-02.md)
+
+## retrieval hints
+- browser, timeout, cdp, profile, openclaw, chrome
+- memory, embedding, aiberm, token, search
+- 东哥, 偏好, 飞书, feishu
+
+## recency
+- last updated: 2026-02-20

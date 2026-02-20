@@ -1,0 +1,2 @@
+{"ts":"2026-02-20","type":"config","lesson":"浏览器控制超时根因：defaultProfile 指向 chrome extension relay 而非 openclaw managed chrome，排查方法：lsof 看端口 + curl 测 CDP","tags":["browser","timeout","cdp"]}
+{"ts":"2026-02-20","type":"config","lesson":"memory_search 需要 embedding API key，aiberm 支持 OpenAI 兼容 embedding，配置路径：agents.defaults.memorySearch.remote.baseUrl + apiKey","tags":["memory","embedding","config"]}

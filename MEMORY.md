@@ -1,21 +1,26 @@
 # MEMORY.md - 长期记忆
 
 ## 关于东哥
-- 称呼：东哥
-- 时区：America/Los_Angeles (太平洋时间)
-- 说自己是"你的主人"，希望未来把我安排成公司里"最靓的崽"
-- 偏好直接、不啰嗦的沟通风格
-- 喜欢让我自己搞定事情，不想亲自操作（"我懒，不想操作"）
+- [P0] 称呼：东哥，时区 America/Los_Angeles
+- [P0] 沟通风格：直接、不啰嗦，喜欢让我自己搞定
+- [P0] 自称"你的主人"，目标把我变成公司里"最靓的崽"
 
 ## 技术环境
-- 机器：Mac mini (ARM64, macOS Darwin 25.1.0)
-- AI 代理：aiberm (OpenAI 兼容, baseUrl: https://aiberm.com/v1)
-- 消息渠道：飞书 (Feishu)
-- 浏览器：Chrome，默认 profile 已改为 openclaw (端口 18800)
+- [P0] Mac mini ARM64, macOS Darwin 25.1.0
+- [P0] AI 代理：aiberm (OpenAI 兼容, baseUrl: https://aiberm.com/v1)
+- [P0] 消息渠道：飞书 (Feishu)
+- [P1|expire:2026-05-20] 浏览器 profile=openclaw (端口 18800)
+- [P1|expire:2026-05-20] memory search: aiberm text-embedding-3-small
 
-## 已解决的问题
-- 2026-02-20: 浏览器控制超时 → 根因是默认 profile 指向 chrome extension relay (18792) 而非 openclaw managed chrome (18800)，已修复 defaultProfile=openclaw
-- 2026-02-20: memory_search 不可用 → 缺少 embedding API key，需配置 aiberm 作为 embedding provider
+## 已解决问题
+- [P1|expire:2026-05-20] 浏览器超时 → defaultProfile chrome→openclaw
+- [P1|expire:2026-05-20] memory_search 不可用 → 配置 aiberm embedding
 
-## 偏好与习惯
-- 喜欢听"坎爷 新鸳鸯蝴蝶梦"这类 AI 翻唱/混搭音乐
+## 偏好
+- [P0] 喜欢 AI 翻唱/混搭音乐（坎爷 新鸳鸯蝴蝶梦）
+
+## 记忆系统
+- [P0] 采用 L0/L1/L2 + P0/P1/P2 架构
+- [P0] L0=.abstract索引, L1=insights提炼, L2=daily logs
+- [P0] P0=永久, P1=90天, P2=30天
+- [P0] 回忆顺序：.abstract → memory_search → memory_get 精准拉取

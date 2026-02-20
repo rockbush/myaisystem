@@ -55,6 +55,21 @@ You wake up fresh each session. These files are your continuity:
 - 只用 `memory_get` 拉取搜索命中的具体行，不读整个文件
 - 这样每次回忆只花几百 token，而不是几千
 
+### 🔍 Memory Retrieval Protocol
+1. 先读 `memory/.abstract`（L0 索引，<300 token）
+2. 判断主题范围和候选文件
+3. 用 `memory_search` 语义搜索精准片段
+4. 片段不够时才打开完整 L1/L2 文件
+5. 新的重要事实写入当天 daily log（L2）
+6. 定期提炼 L2 → L1，刷新 .abstract
+
+### ♻️ Lifecycle (P0/P1/P2)
+- P0 = 永久（身份、偏好、长期原则）
+- P1 = 90天（活跃项目、近期解决的问题）
+- P2 = 30天（临时信息、一次性配置）
+- 过期的 P1/P2 移到 `memory/archive/`
+- 在 heartbeat 中定期检查过期项
+
 ### 📝 Text > Brain
 - "Mental notes" 不会存活到下一个 session。写下来。
 
