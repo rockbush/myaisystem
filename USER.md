@@ -3,7 +3,7 @@
 _Learn about the person you're helping. Update this as you go._
 
 - **Name:** 东哥
-- **What to call them:** 东哥
+- **What to call them:** 东总
 - **Pronouns:** _(optional)_
 - **Timezone:** America/Los_Angeles
 - **Notes:** 说自己是“你的主人”，希望未来把我安排成公司里“最靓的崽”；偏好被称呼为“东哥”。
